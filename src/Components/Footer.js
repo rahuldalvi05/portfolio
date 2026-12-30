@@ -1,22 +1,17 @@
-import { faEnvelope, faHeart, faMobile, faPhone } from "@fortawesome/free-solid-svg-icons";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { profile } from '../portfolioData';
 
-function Footer() {
+export default function Footer() {
     return (
-        <div className='text-center mb-4 '>
-
-            <div className="md:flex justify-center">
-                <div className="md:p-2 md:text-xl text-base font-semibold leading-loose text-gray-900 dark:text-white">
-                    <FontAwesomeIcon icon={faPhone} className="text-sky-900 " /> : +91 8879944133
+        <footer className="site-footer">
+            <div className="container footer-inner">
+                <div>
+                    <strong>{profile.name}</strong>
+                    <p>{profile.location}</p>
                 </div>
-                <div className="md:p-2 md:text-xl text-base font-semibold leading-loose text-gray-900 dark:text-white">
-                    <FontAwesomeIcon icon={faEnvelope} className="text-sky-900" /> : rahuldalvi1999@gmail.com
+                <div className="footer-links">
+                    {profile.links.map(({ label, href }) => <a key={label} href={href}>{label}</a>)}
                 </div>
             </div>
-            <p className='md:p-2 md:text-xl text-base font-semibold leading-loose text-gray-900 dark:text-white'>
-                Made with <FontAwesomeIcon icon={faHeart} className='text-red-600' /> by Rahul Dalvi
-            </p>
-        </div>
-    )
+        </footer>
+    );
 }
-export default Footer;

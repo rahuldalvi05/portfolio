@@ -1,0 +1,192 @@
+[
+    {
+        "id": "clinical-ai",
+        "featured": {
+            "label": "Hands-on AI development",
+            "title": "Clinical research assistant"
+        },
+        "title": "AI Assistant for Clinical Research",
+        "company": "Johnson & Johnson",
+        "focus": "Applied AI",
+        "problem": "Research teams needed a way to ask questions about trial data and retrieve answers without assembling reports manually.",
+        "contribution": "I built conversational workflows with LangGraph, Python, and FastAPI to query clinical trial datasets.",
+        "details": {
+            "problem": "Clinical researchers needed answers to questions about trial data, but answering complex questions meant manually retrieving data and assembling reports. The engineering task was to connect a conversational interface to the trial datasets so researchers could ask questions and retrieve information through a repeatable workflow.",
+            "contributions": [
+                {
+                    "label": "Workflow orchestration",
+                    "text": "I designed and built a multi-agent conversational workflow with LangGraph in Python. LangGraph coordinates the agent steps needed to handle a research question and retrieve the relevant trial data."
+                },
+                {
+                    "label": "Backend integration",
+                    "text": "I used FastAPI to expose the workflow to the application. The API connects the conversational experience with the Python workflow so users can query trial data from the application."
+                },
+                {
+                    "label": "Research workflow automation",
+                    "text": "I built the retrieval flow to automate work that had previously required manual report generation."
+                }
+            ]
+        },
+        "overview": {
+            "flow": [
+                "Researcher asks a question",
+                "LangGraph coordinates the agents",
+                "Assistant retrieves trial information"
+            ],
+            "technologies": [
+                "LangGraph",
+                "Python",
+                "FastAPI"
+            ]
+        }
+    },
+    {
+        "id": "tech-portfolios",
+        "featured": {
+            "label": "Project leadership and AI",
+            "title": "Technology portfolio management"
+        },
+        "title": "Technology Portfolio Management",
+        "company": "Johnson & Johnson",
+        "focus": "Engineering leadership",
+        "problem": "Technology leaders needed a consolidated view of their product groups, budgets, and staffing across internal teams and external partners.",
+        "contribution": "I lead the project that brings together information from Jira, Bitbucket, Confluence, and SharePoint so leaders can track their portfolios. I also worked on an AI assistant that answers questions about the portfolio.",
+        "details": {
+            "problem": "Technology leaders needed to see which product groups they owned, how budgets were allocated, and how staffing was split between internal teams and external partners. The information came from several engineering and collaboration tools, so leaders had to consult multiple sources to understand a single portfolio.",
+            "contributions": [
+                {
+                    "label": "Engineering leadership and scope",
+                    "text": "I lead the portfolio management project. The application brings product groups, budgets, and staffing into a single portfolio view so leaders can review those dimensions together."
+                },
+                {
+                    "label": "Data integration",
+                    "text": "I lead the work to bring together information from Jira, Bitbucket, Confluence, and SharePoint. These tools provide different kinds of project and documentation context, which the application presents alongside portfolio information."
+                },
+                {
+                    "label": "AI assistant",
+                    "text": "I contributed to the assistant that answers natural-language questions about portfolio information. It gives leaders another way to find details about product groups, budgets, and staffing alongside the portfolio views."
+                }
+            ]
+        },
+        "overview": {
+            "flow": [
+                "Engineering and collaboration data",
+                "Consolidated portfolio view",
+                "Leaders review portfolios or ask the AI assistant"
+            ],
+            "technologies": [
+                "Jira",
+                "Bitbucket",
+                "Confluence",
+                "SharePoint"
+            ]
+        }
+    },
+    {
+        "id": "clinical-nlp",
+        "title": "Clinical NLP Analytics",
+        "company": "Two95 International",
+        "focus": "Full-stack development",
+        "problem": "Research teams needed to extract insights from unstructured clinical data.",
+        "contribution": "I built an NLP product with .NET Core and Angular that automated insight extraction.",
+        "details": {
+            "problem": "Clinical research teams needed usable information from unstructured datasets. The application had to automate insight extraction and give researchers a dashboard where they could review what the system found.",
+            "contributions": [
+                {
+                    "label": "NLP application",
+                    "text": "I built the NLP product with .NET Core and Angular. Its processing pipeline extracts insights from unstructured clinical data and makes them available to the application."
+                },
+                {
+                    "label": "Dashboard development",
+                    "text": "I built Angular dashboard components to present the extracted information. I focused on rendering efficiency and usability so researchers could review the results in the application."
+                },
+                {
+                    "label": "Workflow automation",
+                    "text": "I automated workflows around site intelligence and investigator profiles to support the trial enrollment process."
+                }
+            ]
+        },
+        "overview": {
+            "flow": [
+                "Unstructured clinical data",
+                "NLP extracts insights",
+                "Angular dashboard presents results"
+            ],
+            "technologies": [
+                ".NET Core",
+                "Angular",
+                "NLP"
+            ]
+        }
+    },
+    {
+        "id": "serverless-ingestion",
+        "title": "Serverless Data Ingestion",
+        "company": "Two95 International",
+        "focus": "Cloud engineering",
+        "problem": "The data ingestion pipeline needed a more cost-efficient backend.",
+        "contribution": "I deployed event-driven microservices with AWS Lambda and API Gateway to streamline ingestion.",
+        "details": {
+            "problem": "The data ingestion pipeline needed to handle incoming events with a more cost-efficient backend. The goal was to streamline how incoming data was accepted and processed while reducing the infrastructure required to run ingestion.",
+            "contributions": [
+                {
+                    "label": "API layer",
+                    "text": "I deployed API Gateway endpoints alongside the serverless ingestion services. API Gateway provided the API entry point for ingestion requests."
+                },
+                {
+                    "label": "Event-driven processing",
+                    "text": "I deployed AWS Lambda functions for the ingestion microservices. The functions run in response to events, so the processing path does not require a dedicated application server to be running continuously."
+                }
+            ]
+        },
+        "overview": {
+            "flow": [
+                "Incoming ingestion request",
+                "API Gateway receives the request",
+                "AWS Lambda processes the event"
+            ],
+            "technologies": [
+                "AWS Lambda",
+                "API Gateway"
+            ]
+        }
+    },
+    {
+        "id": "distributed-microservices",
+        "title": "Distributed Microservices",
+        "company": "LTIMindtree",
+        "focus": "Distributed systems",
+        "problem": "The services needed to respond quickly under high concurrency.",
+        "contribution": "I developed asynchronous microservices designed to maintain low latency under load.",
+        "details": {
+            "problem": "A central R&D platform needed to bring together data from legacy systems and respond quickly when many requests arrived at once. Service concurrency, database access, and schema updates were engineering concerns because all three affected how the platform ran under load and during releases.",
+            "contributions": [
+                {
+                    "label": "Asynchronous services",
+                    "text": "I built .NET Core services for the R&D data hub and used asynchronous execution patterns to support concurrent requests without keeping request threads blocked while waiting for operations to finish."
+                },
+                {
+                    "label": "Storage and queries",
+                    "text": "I refactored MySQL queries, integrated AWS S3 object storage, and used repository patterns to keep data-access logic separate from application logic."
+                },
+                {
+                    "label": "Database deployments",
+                    "text": "I automated schema migrations with Liquibase and integrated them into CI/CD. That made database changes part of the deployment pipeline."
+                }
+            ]
+        },
+        "overview": {
+            "flow": [
+                "Legacy R&D data sources",
+                ".NET Core data hub",
+                "Services support data access and search"
+            ],
+            "technologies": [
+                ".NET Core",
+                "MySQL",
+                "AWS S3",
+                "Liquibase"
+            ]
+        }
+    }
+]

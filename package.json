@@ -25,6 +25,7 @@
     "predeploy":"npm run build",
     "deploy":"gh-pages -d  build",
     "build": "react-scripts build",
+    "postbuild": "node scripts/write-route-entries.cjs",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
