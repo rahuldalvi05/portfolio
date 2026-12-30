@@ -18,7 +18,7 @@ export default function Home() {
                 <div className="motion-copy">
                     <p className="eyebrow">{profile.name} · {profile.title}</p>
                     <h1 id="hero-title">I lead teams and build <em>Full Stack and AI applications.</em></h1>
-                    <p className="lede">At Johnson &amp; Johnson, I lead the development of an agentic AI chatbot that answers questions about clinical operations and builds dashboards on demand from live data.</p>
+                    <p className="lede">My work spans web platforms, APIs, cloud services, and applied AI. I shape the architecture and stay hands-on with development.</p>
                     <div className="actions">
                         <Link className="button primary" to={paths.projects}>Explore my work <span aria-hidden="true">→</span></Link>
                         <ResumeDownload variant="secondary" />
