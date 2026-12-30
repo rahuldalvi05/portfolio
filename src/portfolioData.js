@@ -18,7 +18,7 @@ export const roles = [
         role: 'Senior Software Engineer',
         location: 'Hyderabad, India',
         highlights: [
-            'Built multi-agent workflows with LangGraph, Python, and FastAPI to query clinical trial datasets and automate manual reporting.',
+            'Lead development of an agentic AI chatbot and on-demand dashboards for clinical operations, using LangGraph, Python, and FastAPI with live data retrieval and filtering.',
             'Lead a technology portfolio management project covering product groups, budgets, and internal and external staffing, and contributed to its AI assistant.',
             'Led a cross-functional iOS and Angular team and introduced GitHub Copilot and Cursor into sprint workflows.',
             'Designed microservices with AWS Lambda, EKS, and Valkey for enterprise platforms.',
